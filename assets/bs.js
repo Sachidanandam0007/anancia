@@ -167,11 +167,11 @@ if(cd){const K=window.BS.contact,WA='919361780920';
 const reels=$$('.cv video,.phn video');
 if(reels.length){
  let soundOK=true,active=reels[0];const ratio=new Map(),near=new Set();
- const btns=()=>$$('.snd').forEach(b=>b.hidden=soundOK);
+ const btns=()=>$$('.snd').forEach(b=>b.hidden=soundOK||!b.parentElement.contains(active));
  const go=v=>{const p=v.play();if(p)p.catch(()=>{if(!v.muted){soundOK=false;btns();v.muted=true;v.play().catch(()=>{})}})};
  const apply=()=>{reels.forEach(v=>{const on=v===active;v.muted=!(on&&soundOK);
    if(near.has(v)||on)go(v);else v.pause()})};
- const pick=()=>{let best=null,b=0;reels.forEach(v=>{const r=ratio.get(v)||0;if(r>b){b=r;best=v}});if(best&&b>.25&&best!==active){active=best;apply()}};
+ const pick=()=>{let best=null,b=0;reels.forEach(v=>{const r=ratio.get(v)||0;if(r>b){b=r;best=v}});if(best&&b>.25&&best!==active){active=best;apply();btns()}};
  const vis=new IntersectionObserver(es=>{es.forEach(e=>ratio.set(e.target,e.isIntersecting?e.intersectionRatio:0));pick()},{threshold:[0,.25,.5,.75,1]});
  const prox=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?near.add(e.target):near.delete(e.target));apply()},{rootMargin:'300px 0px'});
  reels.forEach(v=>{vis.observe(v);prox.observe(v)});
@@ -184,5 +184,11 @@ if(reels.length){
  });
  apply();
 }
+/* phones: quick-contact bar after the first screen, hidden over the footer and while menus or forms are open */
+const mbar=$('#mbar');
+if(mbar){let footIn=false;
+ if(foot)new IntersectionObserver(es=>{footIn=es[0].isIntersecting;mb()},{threshold:0}).observe(foot);
+ const mb=()=>{const open=(menu&&menu.classList.contains('open'))||!!document.querySelector('dialog[open]');mbar.classList.toggle('on',scrollY>innerHeight*.6&&!footIn&&!open)};
+ hooks.push(mb);new MutationObserver(mb).observe(document.body,{subtree:true,attributes:true,attributeFilter:['open','class']});mb();}
 onScroll();
 })();

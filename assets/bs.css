@@ -136,7 +136,30 @@ dialog[open]{animation:dlg .4s cubic-bezier(.2,1.6,.4,1)}@keyframes dlg{from{tra
 @media(prefers-reduced-motion:reduce){.snd{animation:none}}
 
 /* tiny phones: WhatsApp button shows its icon only */
-@media(max-width:380px){#nav .btn.wa{padding:0 12px}#nav .btn.wa .t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}#nav .btn.wa .wai{margin:0;width:26px;height:26px}}
+@media(max-width:700px){#nav .btn.wa{padding:0 12px}#nav .btn.wa .t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}#nav .btn.wa .wai{margin:0;width:26px;height:26px}}
 /* big desktops and TVs: use more of the screen */
 @media(min-width:1800px){.w{max-width:1640px}#nav .bar{max-width:1680px;height:76px}body{font-size:19px}.btn{font-size:20px;min-height:56px}.badge-lg{width:60px;height:60px}}
 @media(min-width:2400px){.w{max-width:1960px}#nav .bar{max-width:2000px}}
+
+/* ===== phone layer ===== */
+.mbar{display:none}
+@media(max-width:700px){
+ .mbar{display:flex;gap:10px;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:80;transform:translateY(160%);transition:transform .35s cubic-bezier(.2,1.3,.4,1)}
+ .mbar.on{transform:none}
+ .mbar .btn{flex:1;justify-content:center;min-height:54px;box-shadow:4px 4px 0 var(--nv);border:3px solid var(--nv)}
+ .mbar .mig{flex:none;width:54px;height:54px;display:grid;place-items:center;border-radius:16px;background:var(--pk);color:var(--nv);border:3px solid var(--nv);box-shadow:4px 4px 0 var(--nv)}
+ .mbar .mig svg{width:26px;height:26px}
+ #nav{padding:10px 10px}#nav .bar{height:58px}
+ .logo .wt{display:inline-block!important;font-size:21px;margin-left:8px;white-space:nowrap}
+ /* footer: equal buttons, compact link grid */
+ .fg .btns{display:grid;grid-template-columns:1fr;gap:10px}.fg .btns .btn{justify-content:center;width:100%}
+ .fg h2{font-size:clamp(52px,15vw,80px)}
+ .fl{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;align-items:start}
+ .fl a{font-size:26px;min-height:44px}
+ .fl .flab,.fl .ig{grid-column:1/-1}
+ .shout{display:none}
+ .legal{padding-bottom:calc(22px + env(safe-area-inset-bottom))}
+ body{font-size:17px}
+}
+
+@media(max-width:350px){.logo .wt{display:none!important}}
