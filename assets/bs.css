@@ -31,7 +31,7 @@ p{margin:0 0 12px}
 #nav.on .bar,.solid #nav .bar{background:var(--cr);border-color:var(--nv);box-shadow:4px 4px 0 var(--nv)}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 26px/1 var(--lg);letter-spacing:.02em}
 .badge-lg{display:grid;place-items:center;width:52px;height:52px;flex:none;border-radius:50%;background:var(--or);border:3px solid var(--nv);overflow:hidden;transition:transform .3s cubic-bezier(.3,1.8,.5,1)}
-.badge-lg .lk{font:400 12.5px/.88 var(--lg);text-align:center;transform:rotate(-8deg)}
+.badge-lg .lk{font:400 27px/1 var(--lg);letter-spacing:.01em;transform:rotate(-8deg) translate(-1px,-2px)}.badge-lg .s2{color:var(--yl)}
 .logo:hover .badge-lg{transform:rotate(-14deg) scale(1.08)}
 .nr{display:flex;gap:8px;align-items:center}
 .nr .btn{min-height:48px;font-size:18px;padding:0 18px;box-shadow:none}
@@ -163,3 +163,6 @@ dialog[open]{animation:dlg .4s cubic-bezier(.2,1.6,.4,1)}@keyframes dlg{from{tra
 }
 
 @media(max-width:350px){.logo .wt{display:none!important}}
+
+/* contact form header on phones: stacked, full width */
+@media(max-width:560px){#contact .chd{flex-direction:column;align-items:flex-start;gap:6px}#contact .chd .duo{width:64px}#contact .chd h3{font-size:34px}#contact .chd .hand{font-size:17px}}
