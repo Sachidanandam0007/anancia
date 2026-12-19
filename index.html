@@ -334,6 +334,14 @@
 @media(max-width:480px){.bub{width:52%;font-size:14px}.bL{left:0}.bC{left:14%;width:72%;font-size:16px}.dk{width:18%;left:58%}}
 .story .go .sh{transform:scale(0)}
 
+/* speech-bubble pointer: two plain triangles (outline + fill), nothing drawn over the words */
+.bub::before,.bub::after{content:"";position:absolute;top:100%;bottom:auto;border:0;transform:none;clip-path:polygon(0 0,100% 0,50% 100%)}
+.bub::before{width:26px;height:18px;background:var(--nv);margin-top:0}
+.bub::after{width:16px;height:11px;background:var(--cr);margin-top:-3px}
+.bL::before{left:22%}.bL::after{left:calc(22% + 5px)}
+.bR::before{left:auto;right:18%}.bR::after{left:auto;right:calc(18% + 5px)}
+.bC::before{left:calc(50% - 13px)}.bC::after{left:calc(50% - 8px);background:var(--yl)}
+
 </style>
 </head>
 <body>
