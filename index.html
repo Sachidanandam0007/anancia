@@ -306,17 +306,50 @@
 /* intro on phones: keep S fully on screen after it pops out */
 @media(max-width:480px){.cS,.cB{width:23%}.cB{left:43%}}
 
+/* hero on phones and tablets: panels shrink to leave room for the text and button on any screen height */
+@media(max-width:900px){.panels{height:clamp(190px,calc(100svh - 360px),520px)}.hb{margin-top:12px}}
+@media(max-width:700px){#top{height:170vh}.hb .btn{min-height:52px}}
+/* work list: bigger "See it" buttons and full-row taps */
+.wl .op{min-height:46px;padding:0 18px;display:inline-flex;align-items:center}
+@media(max-width:700px){.wl a{min-height:120px}.stab,.tabs button{min-height:48px}}
+
+/* ----- intro story: B asks for marketing, S brings a 40-slide deck, B cuts the BS ----- */
+.bub{bottom:74%;width:46%;background:var(--cr);color:var(--nv);border:3px solid var(--nv);border-radius:18px;padding:.55em .8em;font:700 clamp(14px,2.4vw,21px)/1.22 var(--k);box-shadow:4px 4px 0 var(--nv);transform:scale(0);transition:transform .35s cubic-bezier(.2,1.6,.4,1);z-index:5;text-wrap:balance}
+.bub::after{content:"";position:absolute;bottom:-15px;width:22px;height:22px;background:var(--cr);border-right:3px solid var(--nv);border-bottom:3px solid var(--nv)}
+.bL{left:2%;transform-origin:30% 120%}.bL::after{left:26%;transform:rotate(45deg) skew(12deg,12deg)}
+.bR{right:0;transform-origin:70% 120%}.bR::after{right:18%;transform:rotate(45deg) skew(12deg,12deg)}
+.bC{left:22%;width:56%;text-align:center;transform-origin:50% 120%;background:var(--yl);font-size:clamp(16px,2.8vw,24px)}.bC::after{left:calc(50% - 11px);background:var(--yl);transform:rotate(45deg)}
+.t1 .bb1,.t2 .bs1,.t3 .bb2,.go .bgo{transform:none}
+/* the deck S carries */
+.dk{left:61%;bottom:30%;width:15%;aspect-ratio:4/3;z-index:4;transform:scale(0) rotate(-12deg);transition:transform .4s cubic-bezier(.2,1.6,.4,1)}
+.dk i{position:absolute;inset:0;background:#fff;border:3px solid var(--nv);box-shadow:3px 3px 0 #c9c9c9,6px 6px 0 var(--nv);background-image:linear-gradient(#9fb3d1,#9fb3d1),linear-gradient(#cfcfcf,#cfcfcf),linear-gradient(#cfcfcf,#cfcfcf),linear-gradient(#cfcfcf,#cfcfcf);background-size:60% 12%,78% 7%,64% 7%,70% 7%;background-position:16% 16%,16% 46%,16% 64%,16% 82%;background-repeat:no-repeat;transition:transform .55s cubic-bezier(.3,0,.3,1),opacity .55s}
+.dk i.l{clip-path:polygon(0 0,52% 0,46% 100%,0 100%)}.dk i.r{clip-path:polygon(52% 0,100% 0,100% 100%,46% 100%)}
+.dk::after{content:"40 slides";position:absolute;left:50%;top:-1.7em;transform:translateX(-50%) rotate(-4deg);white-space:nowrap;font:700 clamp(11px,1.6vw,16px) var(--k);color:var(--nv);background:var(--yl);border:2px solid var(--nv);border-radius:99px;padding:0 .5em;transition:opacity .3s}
+.t2 .dk,.t3 .dk{transform:rotate(-12deg)}
+.party .dk{transform:rotate(-12deg)}.party .dk::after{opacity:0}
+.party .dk i.l{transform:translate(-90%,120%) rotate(-40deg);opacity:0}.party .dk i.r{transform:translate(90%,140%) rotate(35deg);opacity:0}
+.story .out1 .sh{transform:scale(0)}.story .party .sh{transform:rotate(8deg)}
+.go .say{opacity:0;transition:opacity .3s}
+.story .ld i{animation-duration:9.4s}
+@media(max-width:480px){.bub{width:52%;font-size:14px}.bL{left:0}.bC{left:14%;width:72%;font-size:16px}.dk{width:18%;left:58%}}
+.story .go .sh{transform:scale(0)}
+
 </style>
 </head>
 <body>
 <a class="sr" href="#main">Skip to content</a>
-<div id="intro" aria-hidden="true">
+<div id="intro" aria-hidden="true" class="story">
   <div class="stage" id="stage">
     <div class="hole"><div class="leaf"><i></i></div></div>
     <div class="floor"></div>
     <div class="cS"><div data-c="B"></div></div>
     <div class="cB" data-c="S"></div>
     <p class="kk">Knock<br>knock!</p>
+    <p class="bub bL bb1">I need marketing for my launch. Help?</p>
+    <p class="bub bR bs1">Got this plan from a big firm. 40 slides of “synergy”!</p>
+    <p class="bub bL bb2">40 slides? And not one real idea?</p>
+    <p class="bub bC bgo">Let’s go to Briefly Speaking!</p>
+    <div class="dk" aria-hidden="true"><i class="l"></i><i class="r"></i></div>
     <div class="sh">Snip!</div>
     <div class="say" aria-label="Cut that bull s***"><span class="lk l1">Cut that</span><span class="lk l2">bull s<b>*</b><b>*</b><b>*</b></span></div>
   </div>
@@ -325,7 +358,7 @@
 </div>
 <header id="nav"><div class="bar">
   <a class="logo" href="#top" aria-label="Briefly Speaking, home"><span class="badge-lg" aria-hidden="true"><span class="lk">B<span class="s2">S</span></span></span><span class="wt" aria-hidden="true">Briefly Speaking</span></a>
-  <div class="nr"><a class="btn wa" href="https://wa.me/919361780920" data-contact target="_blank" rel="noopener noreferrer" aria-label="Talk to us on WhatsApp"><svg class="wai" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3z" fill="#25d366" stroke="#0b1437" stroke-width="2.4"/><path d="M11.6 9.6c-.4 0-.9.1-1.3.6-.5.5-1.5 1.5-1.5 3.6s1.6 4.2 1.8 4.5c.2.3 3.1 4.9 7.6 6.6 3.7 1.4 4.5 1.2 5.3 1.1.8-.1 2.6-1.1 3-2.1.4-1 .4-1.9.2-2.1-.1-.2-.4-.3-.9-.6l-3-1.5c-.4-.2-.7-.2-1 .2l-1.3 1.6c-.2.3-.5.3-.9.1-.5-.2-1.9-.7-3.6-2.2-1.3-1.2-2.2-2.6-2.5-3.1-.3-.5 0-.7.2-.9l.7-.8c.2-.3.3-.5.5-.8.1-.3.1-.6 0-.8l-1.4-3.3c-.3-.8-.7-.8-1-.8z" fill="#fff"/></svg><span class="t">Talk to us</span></a><button id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span></button></div>
+  <div class="nr"><a class="btn ctb" href="https://wa.me/919361780920" data-contact target="_blank" rel="noopener noreferrer">Contact us</a><button id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span></button></div>
 </div></header>
 <nav id="menu" aria-label="Site menu" aria-hidden="true">
   <div class="top"><a class="logo" href="#top" aria-label="Briefly Speaking, home"><span class="badge-lg" aria-hidden="true"><span class="lk">B<span class="s2">S</span></span></span><span class="wt" aria-hidden="true">Briefly Speaking</span></a><button id="mx" type="button" aria-label="Close menu">×</button></div>
@@ -337,7 +370,7 @@
     <li><a href="#work"><img src="media/menu-4.webp" alt="">The work</a></li>
   </ul>
   <div class="mwork"><p class="hand">The work</p><a href="work/vandough.html">Vandough</a><a href="work/yukira.html">Yukira</a><a href="work/1-pop.html">1 POP</a><a href="work/acre.html">ACRE</a><a href="work/menus.html">Menu Branding</a></div>
-  <div class="bot"><a class="ct" href="https://wa.me/919361780920" data-contact target="_blank" rel="noopener noreferrer">WhatsApp or Instagram</a><div class="wav"><div data-c="B"></div><div data-c="S"></div></div></div>
+  <div class="bot"><a class="ct" href="https://wa.me/919361780920" data-contact target="_blank" rel="noopener noreferrer">Contact us</a><div class="wav"><div data-c="B"></div><div data-c="S"></div></div></div>
 </nav>
 
 <main id="main">
@@ -430,9 +463,9 @@
     <ul class="rvg"><li class="rvc pop" style="--rt:-1.5deg"><span class="ph">Review 1 · coming soon</span><svg class="qm" viewBox="0 0 60 44" aria-hidden="true"><path d="M4 40V24C4 12 10 5 22 3v8c-6 2-8 6-8 11h8v18zM34 40V24c0-12 6-19 18-21v8c-6 2-8 6-8 11h8v18z" fill="#ff8db4" stroke="#0b1437" stroke-width="3" stroke-linejoin="round"/></svg><div class="lines" aria-hidden="true"><i></i><i></i><i style="width:62%"></i></div><p class="who"><span class="av" aria-hidden="true"></span><span>Client name<br><small>Brand</small></span></p></li><li class="rvc pop" style="--rt:1deg"><span class="ph">Review 2 · coming soon</span><svg class="qm" viewBox="0 0 60 44" aria-hidden="true"><path d="M4 40V24C4 12 10 5 22 3v8c-6 2-8 6-8 11h8v18zM34 40V24c0-12 6-19 18-21v8c-6 2-8 6-8 11h8v18z" fill="#ff8db4" stroke="#0b1437" stroke-width="3" stroke-linejoin="round"/></svg><div class="lines" aria-hidden="true"><i></i><i></i><i style="width:62%"></i></div><p class="who"><span class="av" aria-hidden="true"></span><span>Client name<br><small>Brand</small></span></p></li><li class="rvc pop" style="--rt:-1deg"><span class="ph">Review 3 · coming soon</span><svg class="qm" viewBox="0 0 60 44" aria-hidden="true"><path d="M4 40V24C4 12 10 5 22 3v8c-6 2-8 6-8 11h8v18zM34 40V24c0-12 6-19 18-21v8c-6 2-8 6-8 11h8v18z" fill="#ff8db4" stroke="#0b1437" stroke-width="3" stroke-linejoin="round"/></svg><div class="lines" aria-hidden="true"><i></i><i></i><i style="width:62%"></i></div><p class="who"><span class="av" aria-hidden="true"></span><span>Client name<br><small>Brand</small></span></p></li></ul><p class="swp" aria-hidden="true">Swipe <span>→</span></p>
   </div>
 </section>
-<svg class="torn" data-torn style="color:var(--pk);background:var(--cr)" viewBox="0 0 1440 42" preserveAspectRatio="none" aria-hidden="true"></svg>
 </main>
 <footer id="foot">
+  <svg class="torn ftorn" data-torn style="color:var(--pk)" viewBox="0 0 1440 42" preserveAspectRatio="none" aria-hidden="true"></svg>
   <div class="flood" id="flood"></div>
   <div class="shout" id="shout" aria-hidden="true"><div data-c="meg"></div></div>
   <div class="w fg">
@@ -452,7 +485,7 @@
   <div class="w wm"><span class="lk" id="wmk">Briefly Speaking</span></div>
   <div class="w legal"><span>© 2026 Briefly Speaking</span><span>An independent creative house</span><span>Cut the BS.</span></div>
 </footer>
-<div class="mbar" id="mbar" aria-label="Quick contact"><a class="btn wa" href="https://wa.me/919361780920" data-contact target="_blank" rel="noopener noreferrer"><svg class="wai" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3z" fill="#25d366" stroke="#0b1437" stroke-width="2.4"/><path d="M11.6 9.6c-.4 0-.9.1-1.3.6-.5.5-1.5 1.5-1.5 3.6s1.6 4.2 1.8 4.5c.2.3 3.1 4.9 7.6 6.6 3.7 1.4 4.5 1.2 5.3 1.1.8-.1 2.6-1.1 3-2.1.4-1 .4-1.9.2-2.1-.1-.2-.4-.3-.9-.6l-3-1.5c-.4-.2-.7-.2-1 .2l-1.3 1.6c-.2.3-.5.3-.9.1-.5-.2-1.9-.7-3.6-2.2-1.3-1.2-2.2-2.6-2.5-3.1-.3-.5 0-.7.2-.9l.7-.8c.2-.3.3-.5.5-.8.1-.3.1-.6 0-.8l-1.4-3.3c-.3-.8-.7-.8-1-.8z" fill="#fff"/></svg>Talk to us</a><a class="mig" href="https://ig.me/m/brieflyspeaking.in" target="_blank" rel="noopener noreferrer" aria-label="Instagram DM"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="17.4" cy="6.6" r="1.4" fill="currentColor"/></svg></a></div>
+<div class="mbar" id="mbar"><a class="btn" href="https://wa.me/919361780920" data-contact target="_blank" rel="noopener noreferrer">Contact us <span aria-hidden="true">→</span></a></div>
 
 <dialog id="contact" aria-labelledby="cft">
   <div id="cform" class="bf">

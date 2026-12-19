@@ -12,12 +12,11 @@ const T=[],at=(ms,f)=>T.push(setTimeout(f,ms));
 const done=()=>{T.forEach(clearTimeout);intro.remove();document.documentElement.style.overflow='';try{sessionStorage.setItem('bs6','1')}catch(e){}};
 if(seen||RM||location.hash.length>1){intro.remove()}
 else{document.documentElement.style.overflow='hidden';scrollTo(0,0);
-  at(1300,()=>stage.classList.add('knock'));
-  at(1850,()=>{stage.classList.remove('knock');stage.classList.add('open')});
-  at(2050,()=>stage.classList.add('out1'));
-  at(2600,()=>stage.classList.add('party'));
-  at(4100,()=>stage.classList.add('zoom'));
-  at(4900,done);
+  const c=stage.classList,on=k=>()=>c.add(k),off=k=>()=>c.remove(k);
+  /* story: B asks for marketing, knocks, S comes out with a 40-slide plan, B cuts the BS, they head in */
+  window.BSIntro=[[1100,on('t1')],[2700,()=>{c.remove('t1');c.add('knock')}],[3200,()=>{c.remove('knock');c.add('open')}],[3400,on('out1')],
+   [3800,on('t2')],[5600,()=>{c.remove('t2');c.add('t3')}],[7200,()=>{c.remove('t3');c.add('party')}],[8700,on('go')],[9700,on('zoom')],[10500,done]];
+  window.BSIntro.forEach(([ms,f])=>at(ms,f));
   $('#skip').addEventListener('click',done)}
 
 /* hero: scrolling opens the door, B and S walk out, every panel changes */

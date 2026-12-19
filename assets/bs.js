@@ -137,7 +137,7 @@ window.BSReveal=root=>(root||document).querySelectorAll('.pop:not(.in)').forEach
 if(foot)new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){$('#shout').classList.add('in');o.disconnect()}}),{threshold:.2}).observe(foot);
 
 /* footer wordmark fit */
-const wmk=$('#wmk');if(wmk){const fit=()=>{wmk.style.fontSize='100px';const r=(wmk.parentElement.clientWidth-50)/wmk.scrollWidth;wmk.style.fontSize=Math.min(240,Math.floor(100*r))+'px'};
+const wmk=$('#wmk');if(wmk){const fit=()=>{wmk.style.fontSize='100px';const cs=getComputedStyle(wmk.parentElement),inner=wmk.parentElement.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);const r=inner*.9/wmk.scrollWidth;wmk.style.fontSize=Math.min(240,Math.floor(100*r))+'px'};
 (document.fonts?.ready||Promise.resolve()).then(fit);new ResizeObserver(fit).observe(wmk.parentElement)}
 
 /* contact: name, brand, need, details -> WhatsApp (or copy for Instagram) */

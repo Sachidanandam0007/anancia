@@ -136,7 +136,7 @@ dialog[open]{animation:dlg .4s cubic-bezier(.2,1.6,.4,1)}@keyframes dlg{from{tra
 @media(prefers-reduced-motion:reduce){.snd{animation:none}}
 
 /* tiny phones: WhatsApp button shows its icon only */
-@media(max-width:700px){#nav .btn.wa{padding:0 12px}#nav .btn.wa .t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}#nav .btn.wa .wai{margin:0;width:26px;height:26px}}
+@media(max-width:1px){#nav .btn.wa{padding:0 12px}#nav .btn.wa .t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}#nav .btn.wa .wai{margin:0;width:26px;height:26px}}
 /* big desktops and TVs: use more of the screen */
 @media(min-width:1800px){.w{max-width:1640px}#nav .bar{max-width:1680px;height:76px}body{font-size:19px}.btn{font-size:20px;min-height:56px}.badge-lg{width:60px;height:60px}}
 @media(min-width:2400px){.w{max-width:1960px}#nav .bar{max-width:2000px}}
@@ -166,3 +166,29 @@ dialog[open]{animation:dlg .4s cubic-bezier(.2,1.6,.4,1)}@keyframes dlg{from{tra
 
 /* contact form header on phones: stacked, full width */
 @media(max-width:560px){#contact .chd{flex-direction:column;align-items:flex-start;gap:6px}#contact .chd .duo{width:64px}#contact .chd h3{font-size:34px}#contact .chd .hand{font-size:17px}}
+
+/* footer: the pink tear sits on the footer, and the rising orange fills right up to it */
+footer .ftorn{position:absolute;top:0;left:0;margin:0;z-index:2}
+.wm{line-height:1;padding-bottom:calc(14px + .14em)}
+#wmk{line-height:1}
+/* header bar: badge sits inside the bar, centred */
+#nav .bar{padding:0 7px}
+.logo{min-width:0}
+@media(max-width:700px){
+ #nav .bar{height:62px;padding:0 6px}
+ .badge-lg{width:46px;height:46px;border-width:3px}
+ .badge-lg .lk{font-size:24px;transform:rotate(-8deg) translate(-1px,-1px)}
+ #burger{width:48px;height:48px}
+ #nav .btn.wa{height:48px;min-height:48px}
+ .logo .wt{font-size:20px}
+ /* bigger, easier taps on phones */
+ .btn{min-height:52px;font-size:18px;padding-inline:20px}
+ .chips label span,#contact .chips span{min-height:46px;display:inline-flex;align-items:center;padding:0 18px}
+}
+.legal{margin-top:clamp(14px,2vw,26px)}
+
+/* "Contact us" in the header */
+#nav .ctb{white-space:nowrap}
+@media(max-width:700px){#nav .ctb{min-height:46px;height:46px;padding:0 14px;font-size:16px}}
+@media(max-width:420px){.logo .wt{display:none!important}}
+.mbar .btn{width:100%}
