@@ -1,0 +1,627 @@
+{
+ "meta_description": "Briefly Speaking is an independent creative house: advertising, branding and marketing under one roof. Reels, shoots, menus, social media and launches, with each brand for 3 to 4 months. Cut the BS.",
+ "nav": {
+  "dm": "Talk to us",
+  "menu_links": {
+   "about": "Who's behind it",
+   "everything": "What we cover",
+   "stages": "How we work",
+   "services": "What we do",
+   "work": "The work"
+  },
+  "menu_contact": "WhatsApp or Instagram"
+ },
+ "hero": {
+  "h_before": "Death by slide deck?",
+  "h_after": "Cut the BS.",
+  "p1_cap": "Most launches start with a 40-slide deck.",
+  "p1_prop": "Slide 1 of 40",
+  "p2_cap": "Then B and S kick the door in.",
+  "p3_cap_before": "Without us: the “pleased to announce” post.",
+  "p3_prop_before": "We are pleased to announce our new menu!",
+  "p3_cap_after": "With us: something people actually stop for.",
+  "bar_text": "Advertising, branding and marketing under one roof. No buzzwords, no fake promises.",
+  "bar_cta": "See what we do"
+ },
+ "about": {
+  "kicker": "The person behind it",
+  "title": "The founder, in her own words."
+ },
+ "stages": {
+  "kicker": "We stick around",
+  "title": "3 to 4 months, not one post.",
+  "body": "We don't hand over a file and vanish. We stay with each brand from before the launch to well after it.",
+  "steps": [
+   {
+    "name": "Pre-launch",
+    "line": "We find what's genuinely interesting about you, then build the look, the menu and the first reels."
+   },
+   {
+    "name": "Launch",
+    "line": "Reels go out, people show up, and nobody posts 'Coming soon' for the fourth time."
+   },
+   {
+    "name": "Post-launch",
+    "line": "We check the numbers, keep what works and quietly retire what didn't."
+   }
+  ],
+  "cta": "Tell us about your launch"
+ },
+ "services": {
+  "kicker": "What we do",
+  "title": "Three things, done properly.",
+  "items": [
+   {
+    "name": "Advertising",
+    "char": "Meg",
+    "intro": "Meg, the loud one",
+    "words": "Reels · Ad films · Campaigns",
+    "gets": [
+     "Reels and ad films, from script to final edit",
+     "Photo and video shoots for food, products and people",
+     "Launch campaigns, event promos and paid ads"
+    ],
+    "cta": "See our reels"
+   },
+   {
+    "name": "Branding",
+    "char": "Tag",
+    "intro": "Tag, the one with taste",
+    "words": "Identity · Menus · Packaging",
+    "gets": [
+     "Brand names, logos and a complete visual identity",
+     "Menus, packaging and print that make people buy",
+     "A brand voice and guidelines your whole team can follow"
+    ],
+    "cta": "See our menu branding"
+   },
+   {
+    "name": "Marketing",
+    "char": "Bill",
+    "intro": "Bill, the one who reads the numbers",
+    "words": "Social · Strategy · Growth",
+    "gets": [
+     "Social media management and content calendars",
+     "Digital marketing and ad campaigns across platforms",
+     "Monthly reports that show what is working, and what is not"
+    ],
+    "cta": "Talk to us about marketing"
+   }
+  ]
+ },
+ "work": {
+  "title": "The work",
+  "sub": "The brands we have made noise for. Click one to see the whole story.",
+  "filters": {
+   "all": "Everything",
+   "reels": "Reels",
+   "menus": "Menu branding"
+  },
+  "row_cta": "See it"
+ },
+ "projects": [
+  {
+   "slug": "vandough",
+   "brand": "Vandough",
+   "kind": "Reels for a pizza café",
+   "list_line": "Picked a fight with Italians. Won it with butter chicken.",
+   "caption": "desi, on a crust",
+   "intro": "Vandough makes artisanal pizzas, some with flavours Italy never signed off on. We made three reels: one that defends Indian pizza, one that turns the menu into a hunger quiz, and one that lets the wood-fired oven win the argument.",
+   "facts": [
+    {
+     "label": "Brand",
+     "value": "Vandough, café and pizzeria"
+    },
+    {
+     "label": "What we made",
+     "value": "3 reels"
+    },
+    {
+     "label": "Format",
+     "value": "Vertical 9:16, captions burned in"
+    },
+    {
+     "label": "On the plate",
+     "value": "Indian-fusion pizzas, salads, mushrooms, fries"
+    }
+   ],
+   "items": [
+    {
+     "file": "indian-pizza",
+     "title": "Indian Pizza",
+     "hook": "I'm about to offend some Italians!",
+     "what": "A presenter defends four Indian-fusion pizzas, from Paneer Makhanwala to Kerala Roast, with slapstick for the messy bits.",
+     "why": "If butter chicken belongs on a naan, the argument is basically over.",
+     "tags": [
+      "Comedy",
+      "Food"
+     ]
+    },
+    {
+     "file": "how-hungry",
+     "title": "How Hungry",
+     "hook": "Tell me how hungry you are, and I'll tell you what to order.",
+     "what": "The menu becomes a hunger quiz: light means Caprese, 'a little extra' gets a sombrero, and 'always fries' gets fries.",
+     "why": "A menu nobody reads became a quiz everybody answers.",
+     "tags": [
+      "Menu guide",
+      "Café"
+     ]
+    },
+    {
+     "file": "ghee-roast",
+     "title": "Kundapuri Ghee Roast",
+     "hook": "You know what's weird?",
+     "what": "No presenter, just a voice-over while the dough goes from flour to ghee-roast topping to the wood-fired oven.",
+     "why": "Nobody questions ghee roast on a dosa, so the pizza wins on logic and close-ups.",
+     "tags": [
+      "Process",
+      "Voice-over"
+     ]
+    }
+   ],
+   "cta_title": "Want reels like Vandough's?",
+   "cta_body": "Tell us what's on your menu. We'll find the fight worth picking.",
+   "cta_button": "WhatsApp us"
+  },
+  {
+   "slug": "yukira",
+   "brand": "Yukira",
+   "kind": "Reels for an Asian restaurant",
+   "list_line": "Aubergine fans, a drinks crisis, a very full plate and a not-a-date.",
+   "caption": "four reels, one very full table",
+   "intro": "Yukira serves a mango katsu curry, drinks with names like Wasabi Cucumber and Yo-Kai, and ramen with real heat. We made four reels for them: a recipe with a comic-book 'CRISPY' moment, a drinks menu told like a dilemma, a pun that ends in a full spread, and a lunch that is definitely not a date.",
+   "facts": [
+    {
+     "label": "Brand",
+     "value": "Yukira"
+    },
+    {
+     "label": "What we made",
+     "value": "4 reels"
+    },
+    {
+     "label": "Format",
+     "value": "Vertical 9:16, captions burned in"
+    },
+    {
+     "label": "On the table",
+     "value": "Katsu, drinks, sushi, ramen, cheesecake"
+    }
+   ],
+   "items": [
+    {
+     "file": "aubergine-katsu",
+     "title": "Aubergine Katsu",
+     "hook": "Let me change your opinion about aubergine forever!",
+     "what": "A chef takes the Aubergine Katsu from slice to panko to mango katsu curry to plate, with a comic-book 'CRISPY' panel cut in.",
+     "why": "Aubergine rarely gets a fan club; this reel starts one.",
+     "tags": [
+      "Recipe",
+      "Chef"
+     ]
+    },
+    {
+     "file": "beverages",
+     "title": "Four Drinks, One Crisis",
+     "hook": "The most difficult choice to make in Yukira is which drink to choose!",
+     "what": "Four drinks, four personalities: Matcha Lemonade, Lychee Yakult, Wasabi Cucumber and the Yo-Kai, each built on camera.",
+     "why": "It's a first-world problem, and everyone watching wants that problem.",
+     "tags": [
+      "Drinks",
+      "Menu"
+     ]
+    },
+    {
+     "file": "lot-on-my-plate",
+     "title": "A Lot on My Plate",
+     "hook": "I'm sorry, I can't! I've got a lot on my plate right now.",
+     "what": "A guy turns down a call because he is busy. Then the camera finds his plate: noodles, sushi, glazed chicken, cucumber salad and a wobbly cheesecake.",
+     "why": "An excuse everyone has used, taken literally and served on a very full table.",
+     "tags": [
+      "Comedy",
+      "Food spread"
+     ]
+    },
+    {
+     "file": "is-this-a-date",
+     "title": "Is This a Date?",
+     "hook": "So, is this a date? No!",
+     "what": "Two friends at lunch: he thinks the lighting is romantic, she reminds him it's lunchtime. Then the spicy ramen arrives, he claims he can handle pain, and the waiter brings water.",
+     "why": "The friend zone, a spice brag and a Kung Fu Panda burn, all in 25 seconds, and the ramen still looks like the hero.",
+     "tags": [
+      "Skit",
+      "Ramen"
+     ]
+    }
+   ],
+   "cta_title": "Got a dish nobody gets yet?",
+   "cta_body": "That's our favourite kind. DM us and we'll make it the main character.",
+   "cta_button": "WhatsApp us"
+  },
+  {
+   "slug": "1-pop",
+   "brand": "1 POP",
+   "color": [
+    "#2f5bff",
+    "#fff0d2"
+   ],
+   "char": "meg",
+   "kind": "Reels for a Pilates studio",
+   "list_line": "Only four reformers. We made that the reason to book.",
+   "caption": "small class, big attention",
+   "intro": "1 POP, Place of Pilates, is a small studio with only four reformers. Instead of hiding that, we built a reel around it: fewer people means the instructor knows your name, your injuries and your strengths. We also made the invite for the 1 POP × COZ Sunday morning of Pilates and self-defence.",
+   "facts": [
+    {
+     "label": "Brand",
+     "value": "1 POP, Place of Pilates"
+    },
+    {
+     "label": "What we made",
+     "value": "2 reels"
+    },
+    {
+     "label": "Format",
+     "value": "Vertical 9:16, big kinetic captions"
+    },
+    {
+     "label": "Event",
+     "value": "1 POP × COZ morning at Sports Hive"
+    }
+   ],
+   "items": [
+    {
+     "file": "four-reformers",
+     "title": "Four Reformers",
+     "hook": "I have four reformers.",
+     "what": "The founder walks between the machines and explains why the classes stay small: when she knows your name, your injuries and your weak spots, your body changes. It ends on the logo wall.",
+     "why": "It turns a limit into the selling point. Four machines sounds exclusive, not small.",
+     "tags": [
+      "Founder story",
+      "Kinetic captions"
+     ]
+    },
+    {
+     "file": "popxcoz",
+     "title": "1 POP × COZ: Sunday Self-Defence",
+     "hook": "Doing something different this Sunday.",
+     "what": "The event invite: a presenter walks through Sports Hive while big one-word captions cover the what (30 minutes of Pilates, 90 of self-defence), the when (Aug 23, 7 AM), COZ's refreshments and 'DM to register'.",
+     "why": "'A little harder to mess with' sells self-defence better than any brochure could.",
+     "tags": [
+      "Event",
+      "Kinetic captions"
+     ]
+    }
+   ],
+   "cta_title": "Is your small business secretly a selling point?",
+   "cta_body": "Tell us what makes you different, even if it sounds like a weakness. We will turn it into the reason people choose you.",
+   "cta_button": "WhatsApp us"
+  },
+  {
+   "slug": "acre",
+   "brand": "ACRE",
+   "color": [
+    "#8fd16a",
+    "#0b1437"
+   ],
+   "char": "bill",
+   "kind": "Founder story series for a farm brand",
+   "list_line": "Fresh vegetables, without the five trucks in between.",
+   "caption": "farm to kitchen, fewer stops",
+   "intro": "ACRE, by Kala Green Farms, grows its vegetables close to home, so they reach your kitchen without passing through warehouse after warehouse. We are telling their story as a series. In Episode 2, the founder asks how 'fresh' your online vegetables really are, then shows the distance they travel.",
+   "facts": [
+    {
+     "label": "Brand",
+     "value": "ACRE, by Kala Green Farms"
+    },
+    {
+     "label": "What we made",
+     "value": "A founder story series (Episode 2 here)"
+    },
+    {
+     "label": "Format",
+     "value": "Vertical 9:16, episodic"
+    },
+    {
+     "label": "Shot at",
+     "value": "The greenhouse and the farm"
+    }
+   ],
+   "items": [
+    {
+     "file": "acre-ep2",
+     "title": "Episode 2: Is It Though?",
+     "hook": "Think of the last time you ordered your vegetables online!",
+     "what": "The founder walks the greenhouse, then stands further from the camera with every hand your vegetables pass through: farm, warehouse, truck, warehouse, truck, kitchen. Then he removes the distance.",
+     "why": "The supply chain is shown, not explained: you can see the vegetables getting further away.",
+     "tags": [
+      "Series",
+      "Founder story"
+     ]
+    }
+   ],
+   "cta_title": "Got a story worth more than one post?",
+   "cta_body": "Some brands need a series, not a single reel. Tell us yours and we will plan the episodes.",
+   "cta_button": "WhatsApp us"
+  },
+  {
+   "slug": "menus",
+   "brand": "Menu Branding",
+   "kind": "Menu branding",
+   "list_line": "Ten menus, ten personalities, one goal: make people order.",
+   "caption": "draft ten, still not done",
+   "intro": "A menu is the one piece of a brand people read slowly, so we treat it like branding, not layout. Every menu goes through round after round until it has one job done: making people hungry enough to order.",
+   "facts": [
+    {
+     "label": "Pieces",
+     "value": "10 menus"
+    },
+    {
+     "label": "Themes",
+     "value": "Brunch, weekend, seasonal"
+    },
+    {
+     "label": "Personalities",
+     "value": "Diner, newspaper, poster, minimal"
+    },
+    {
+     "label": "Made for",
+     "value": "Cafés and restaurants, Vandough among them"
+    }
+   ],
+   "items": [
+    {
+     "file": "menu-1",
+     "title": "Brunch & Drinks",
+     "hook": "BRUNCH MENU + DRINKS",
+     "what": "Branded in olive on peach with heavy grotesk headings, so Turkish Eggs read like a headline, not a line item.",
+     "why": "Calm, confident and grown-up: brunch for people who own a French press.",
+     "tags": [
+      "Brunch",
+      "Print"
+     ]
+    },
+    {
+     "file": "menu-2",
+     "title": "Polenta Brunch",
+     "hook": "BRUNCH MENU",
+     "what": "One ingredient, five dishes, branded clean and centred so each one gets its own spotlight.",
+     "why": "Five polenta dishes on one page, and not one feels like a repeat.",
+     "tags": [
+      "Brunch",
+      "Minimal"
+     ]
+    },
+    {
+     "file": "menu-3",
+     "title": "Sunday Brunch Paper",
+     "hook": "SUNDAY BRUNCH",
+     "what": "The brand plays newspaper: a blackletter masthead, columns and dotted rules for an Indian-fusion brunch.",
+     "why": "The only newspaper people still read cover to cover.",
+     "tags": [
+      "Brunch",
+      "Newspaper"
+     ]
+    },
+    {
+     "file": "menu-4",
+     "title": "Breakfast Pizzas",
+     "hook": "BREAKFAST PIZZAS",
+     "what": "Grid paper, a tall green serif and five numbered cards, so pizza for breakfast looks like a plan, not a dare.",
+     "why": "A menu that sounds sure of itself, because the idea needed it.",
+     "tags": [
+      "Brunch",
+      "Cards"
+     ]
+    },
+    {
+     "file": "menu-5",
+     "title": "Sourdough Pancakes",
+     "hook": "SOURDOUGH PANCAKES",
+     "what": "Diner-sign branding: maroon condensed caps, a script swash and big numerals for six pancakes.",
+     "why": "All six cost the same, so you get to choose purely on greed.",
+     "tags": [
+      "Brunch",
+      "Bold type"
+     ]
+    },
+    {
+     "file": "menu-6",
+     "title": "Vandough Weekend Burgers",
+     "hook": "Weekend Menu",
+     "what": "A retro diner personality for Vandough, with an illustrated burger and starburst price badges.",
+     "why": "The Shami Shimmy needed a menu that could keep up with its name.",
+     "tags": [
+      "Weekend",
+      "Retro diner"
+     ]
+    },
+    {
+     "file": "menu-7",
+     "title": "December Weekend",
+     "hook": "Weekend Menu",
+     "what": "Seasonal branding with a handwritten title and block-print pumpkins across pizza, pasta and dessert.",
+     "why": "Pumpkin in a pizza, a pasta and a dessert. It had a busy December.",
+     "tags": [
+      "Seasonal",
+      "Illustrated"
+     ]
+    },
+    {
+     "file": "menu-8",
+     "title": "Weekend, After Dark",
+     "hook": "WEEKEND MENU",
+     "what": "Dark maroon, a tall ivory serif and gold rules: the brand puts on its evening clothes.",
+     "why": "Two pastas, dressed like they have a dinner reservation.",
+     "tags": [
+      "Weekend",
+      "Elegant"
+     ]
+    },
+    {
+     "file": "menu-9",
+     "title": "Vandough Weekend Pasta",
+     "hook": "WEEKEND MENU",
+     "what": "Poster branding for Vandough: butter-yellow card, huge black type and the wordmark, Friday to Sunday.",
+     "why": "You could read this one from across the road.",
+     "tags": [
+      "Weekend",
+      "Poster"
+     ]
+    },
+    {
+     "file": "menu-10",
+     "title": "Vandough Weekend Sandwiches",
+     "hook": "Weekend MENU",
+     "what": "A quiet, minimal Vandough page with a script “Weekend” and a heavy “MENU”, built around white space.",
+     "why": "Lots of white space, because the mortadella does the talking.",
+     "tags": [
+      "Weekend",
+      "Minimal"
+     ]
+    }
+   ],
+   "cta_title": "Is your menu selling, or just listing?",
+   "cta_body": "Send us your dishes. We will keep redrafting until the menu sounds like your brand and makes people order.",
+   "cta_button": "WhatsApp us"
+  }
+ ],
+ "footer": {
+  "kicker": "Got something launching?",
+  "title": "Tell us. We'll be straight.",
+  "body": "Message us on WhatsApp or Instagram with what you're launching and when. We'll tell you honestly what we'd do, and what we wouldn't.",
+  "input_label": "What are you launching?",
+  "input_placeholder": "e.g. a café opening in March",
+  "button": "Start here",
+  "dm_button": "WhatsApp us",
+  "ig_button": "Instagram DM",
+  "legal": [
+   "© 2026 Briefly Speaking",
+   "An independent creative house",
+   "Cut the BS."
+  ]
+ },
+ "brief": {
+  "title": "Start a brief",
+  "sub": "Answer what you can. We'll copy it for you to paste into our Instagram DM.",
+  "q1": "What do you sell?",
+  "q1_ph": "Pizza, Pilates, perfume…",
+  "q2": "What's coming up?",
+  "q2_ph": "A launch, a new menu, an event",
+  "q3": "When is it happening?",
+  "q3_ph": "e.g. August, or 'yesterday, ideally'",
+  "q4": "Anything else we should know? (optional)",
+  "send": "Copy my brief",
+  "cancel": "Close",
+  "err": "Fill in the first two so we know where to start.",
+  "thanks_title": "Brief copied.",
+  "thanks_sub": "Now open our Instagram, start a DM and paste it in. A real person reads every one.",
+  "copied": "Copied to your clipboard.",
+  "not_copied": "Your browser blocked copying. Select the text below and copy it yourself.",
+  "back": "Edit my brief",
+  "open_dm": "Open Instagram DM"
+ },
+ "project_page": {
+  "back": "All work",
+  "next": "Next project",
+  "watch_hint": "Hit play. Sound on.",
+  "menu_hint": "Click any menu to see it full size."
+ },
+ "owner_to_confirm": [
+  "Who made what: the site says 'we made' each reel; the reels section says 'we script, shoot and edit'. Confirm Briefly Speaking did all three for these six reels, or tell us which parts.",
+  "Pop × Coz: what 'POP' is, whether the event is called 'Core Combat', the event year, and the casing COZ vs Coz. The reel's real opening word is the city name; the site quotes the hook without it to follow the one-mention rule.",
+  "Vandough spelling (logo 'VANDOUGH' vs storefront 'VAN DOUGH Café and Pizzeria') and whether 'pizza café' is the right description.",
+  "Yukira spelling (logo YUKIRA vs caption YUKIIRA) and whether 'restaurant' describes it.",
+  "Menus 1, 2, 3, 4, 5, 7 and 8 print no brand: which clients are they, and may they be named? The site only names Vandough on menus 6, 9 and 10.",
+  "'Kundapuri Ghee Roast' spelling (title card) vs the common 'Kundapur Ghee Roast'.",
+  "Whether menu prices may be shown publicly (the copy mentions none; the images do).",
+  "Whether presenters and chefs may appear and be named (the copy names nobody).",
+  "Marketing services listed (content plan, posting support, monthly numbers): confirm these match what Anancia actually offers.",
+  "Instagram handles for Vandough, Yukira, COZ and POP if the project pages should credit them.",
+  "DATE_2_3 (\"Is this a date?\") has no logo; placed under Yukira because it is the same dining room. Confirm.",
+  "1 POP name spelling, and that the Sunday event was a 1 POP × COZ collab.",
+  "ACRE: exact name \"ACRE by Kala Green Farms\", and whether Parts 1 and 3 should be added.",
+  "Real client reviews for the three review slots."
+ ],
+ "everything": {
+  "kicker": "One house, the whole job",
+  "title": "From the first idea to the hundredth post.",
+  "body": "Most brands juggle five vendors and a group chat. We're one independent creative house that travels with your brand through every stage, so nothing gets lost in a forward.",
+  "items": [
+   {
+    "icon": "reel",
+    "name": "Reels and ad films",
+    "line": "Scripted, shot and edited to be watched to the end."
+   },
+   {
+    "icon": "cam",
+    "name": "Photo and video shoots",
+    "line": "Food, products, people and places."
+   },
+   {
+    "icon": "logo",
+    "name": "Brand identity",
+    "line": "Names, logos, colours and a voice."
+   },
+   {
+    "icon": "menu",
+    "name": "Menus and packaging",
+    "line": "The page customers read the longest."
+   },
+   {
+    "icon": "phone",
+    "name": "Social media",
+    "line": "Content calendars, posting and community."
+   },
+   {
+    "icon": "ads",
+    "name": "Digital marketing",
+    "line": "Paid ads and campaigns that reach the right people."
+   },
+   {
+    "icon": "event",
+    "name": "Launches and events",
+    "line": "Teasers, promos and the opening-day buzz."
+   },
+   {
+    "icon": "chart",
+    "name": "Strategy and reports",
+    "line": "Plans up front, honest numbers after."
+   }
+  ],
+  "cta": "Tell us what you need"
+ },
+ "reviews": {
+  "kicker": "In their words",
+  "title": "What clients say.",
+  "sub": "Real reviews from real clients. Landing here soon.",
+  "slots": 3,
+  "items": []
+ },
+ "contact": {
+  "title": "Talk to us",
+  "sub": "Three quick answers and we will reply on WhatsApp. Prefer Instagram? That works too.",
+  "name": "Your name",
+  "name_ph": "e.g. Priya",
+  "brand": "Your business or brand",
+  "brand_ph": "e.g. a café, a clinic, a clothing label",
+  "reason": "What do you need?",
+  "details": "Tell us a little more",
+  "details_ph": "What are you launching, and when?",
+  "reasons": [
+   "Advertising",
+   "Branding",
+   "Marketing",
+   "Not sure yet"
+  ],
+  "wa": "Send on WhatsApp",
+  "ig": "Send on Instagram instead",
+  "cancel": "Close",
+  "err": "Please add your name and a line about what you need.",
+  "ig_title": "Copied for Instagram",
+  "ig_sub": "Your message is copied. Open our Instagram DM and paste it in.",
+  "ig_open": "Open Instagram DM",
+  "back": "Back",
+  "not_copied": "Your browser blocked copying. Select the text below and copy it yourself."
+ }
+}
